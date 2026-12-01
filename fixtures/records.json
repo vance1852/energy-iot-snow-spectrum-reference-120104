@@ -170,6 +170,64 @@
         0.79,
         0.53
       ]
+    },
+    {
+      "device": "sky",
+      "kind": "front",
+      "tick": 34,
+      "spectrum": [
+        0.78,
+        0.52
+      ],
+      "shadowBand": [
+        0.09,
+        0.14
+      ]
+    },
+    {
+      "device": "sky",
+      "kind": "front",
+      "tick": 39,
+      "spectrum": [
+        0.79,
+        0.52
+      ],
+      "shadowBand": [
+        0.1,
+        0.15
+      ]
+    },
+    {
+      "device": "bare",
+      "kind": "rear",
+      "tick": 39,
+      "spectrum": [
+        0.46,
+        0.28
+      ],
+      "pose": "back"
+    },
+    {
+      "device": "B",
+      "kind": "iv",
+      "span": [
+        45,
+        54
+      ],
+      "iv": [
+        [
+          5.7,
+          30
+        ],
+        [
+          5.12,
+          34
+        ],
+        [
+          3.1,
+          38
+        ]
+      ]
     }
   ]
 }
