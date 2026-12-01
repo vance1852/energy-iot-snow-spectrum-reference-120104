@@ -1,0 +1,175 @@
+{
+  "panel": {
+    "frontResponse": [
+      1,
+      0.7
+    ],
+    "rearResponse": [
+      0.5,
+      0.35
+    ],
+    "rearView": [
+      0.64,
+      0.82
+    ],
+    "stableFluxDelta": 0.08,
+    "window": [
+      18,
+      56
+    ],
+    "ivTicks": 9,
+    "moveRefTicks": 6
+  },
+  "controls": {
+    "fixed": {
+      "view": [
+        0.45,
+        0.61
+      ]
+    },
+    "bare": {
+      "view": [
+        0.73,
+        0.83
+      ]
+    },
+    "climate": {
+      "snowAlbedo": [
+        0.67,
+        0.88
+      ]
+    }
+  },
+  "events": [
+    {
+      "device": "A",
+      "kind": "snowDepth",
+      "tick": 18,
+      "mm": [
+        2,
+        4
+      ]
+    },
+    {
+      "device": "fixed",
+      "kind": "spectrum",
+      "tick": 21,
+      "spectrum": [
+        0.64,
+        0.42
+      ]
+    },
+    {
+      "device": "B",
+      "kind": "iv",
+      "span": [
+        21,
+        28
+      ],
+      "iv": [
+        [
+          5.3,
+          30
+        ],
+        [
+          4.8,
+          34
+        ],
+        [
+          2.9,
+          38
+        ]
+      ]
+    },
+    {
+      "device": "desk",
+      "kind": "clean",
+      "tick": 24,
+      "object": "fixed"
+    },
+    {
+      "device": "fixed",
+      "kind": "cover",
+      "tick": 25,
+      "state": "snow"
+    },
+    {
+      "device": "sky",
+      "kind": "front",
+      "tick": 27,
+      "spectrum": [
+        0.77,
+        0.51
+      ],
+      "shadowBand": [
+        0.1,
+        0.17
+      ]
+    },
+    {
+      "device": "fixed",
+      "kind": "cover",
+      "tick": 29,
+      "state": "clear"
+    },
+    {
+      "device": "bare",
+      "kind": "rear",
+      "tick": 31,
+      "spectrum": [
+        0.45,
+        0.28
+      ],
+      "pose": "back"
+    },
+    {
+      "device": "A",
+      "kind": "iv",
+      "span": [
+        32,
+        40
+      ],
+      "iv": [
+        [
+          4.8,
+          30
+        ],
+        [
+          4.25,
+          34
+        ],
+        [
+          2.8,
+          38
+        ]
+      ]
+    },
+    {
+      "device": "A",
+      "kind": "cleaned",
+      "tick": 41,
+      "coverage": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "device": "B",
+      "kind": "snowDepth",
+      "tick": 42,
+      "mm": [
+        2,
+        5
+      ]
+    },
+    {
+      "device": "fixed",
+      "kind": "spectrum",
+      "tick": 43,
+      "spectrum": [
+        0.79,
+        0.53
+      ]
+    }
+  ]
+}
